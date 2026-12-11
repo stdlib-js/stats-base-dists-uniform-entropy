@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`8cb8826`](https://github.com/stdlib-js/stdlib/commit/8cb8826511c8816a82e3778db60ca5532d0748b0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/entropy` [(#17372)](https://github.com/stdlib-js/stdlib/pull/17372) _(by Razeen Shaheed)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
 -   [`9733443`](https://github.com/stdlib-js/stdlib/commit/97334439df4be90461f99e0a5346e82e9bfed456) - **test:** migrate `stats/base/dists/uniform/entropy` to ULP-based assertions [(#14108)](https://github.com/stdlib-js/stdlib/pull/14108) _(by Philipp Burckhardt)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
@@ -26,9 +27,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
